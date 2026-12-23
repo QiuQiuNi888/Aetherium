@@ -1,6 +1,7 @@
 {
   "name": "aetherium",
   "version": "0.2.0",
+  "packageManager": "pnpm@9.15.0",
   "private": true,
   "license": "AGPL-3.0-or-later",
   "description": "Aetherium — 开源 AI 角色扮演与对话创作平台 · BYO API · 多平台部署 · iPhone PWA 优先",
