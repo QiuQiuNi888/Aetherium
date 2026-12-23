@@ -1,0 +1,107 @@
+{
+  "app": {
+    "name": "Aetherium",
+    "tagline": "点开就玩 · 玩个痛快 · 长篇不断 · 数据在你手里",
+    "footer": "© 2026 Aetherium · AGPL v3 · 源码开源"
+  },
+  "launch": {
+    "startAnonymous": "直接开玩（免注册）",
+    "hint": "不用注册 · 接你自己的 API · 数据和规则都归你"
+  },
+  "nav": {
+    "chat": "聊天",
+    "characters": "角色",
+    "memory": "记忆",
+    "settings": "设置",
+    "theme": "主题",
+    "motion": "动效"
+  },
+  "chat": {
+    "title": "聊天",
+    "newSession": "新对话",
+    "sessions": "会话",
+    "inputPlaceholder": "说点什么…（回车发送，Shift+回车换行）",
+    "send": "发送",
+    "sending": "…",
+    "stop": "停",
+    "emptyTitle": "开聊吧",
+    "emptyDesc": "挑个角色，或者直接开始打字",
+    "error": "出了点小问题"
+  },
+  "characters": {
+    "title": "角色",
+    "create": "新建",
+    "import": "导入",
+    "name": "名字",
+    "namePlaceholder": "比如：星野凛",
+    "tagline": "一句话简介",
+    "taglinePlaceholder": "温柔的咖啡店店主",
+    "personality": "性格",
+    "personalityPlaceholder": "温柔、细心，偶尔毒舌…",
+    "speakingStyle": "说话方式",
+    "speakingStylePlaceholder": "句尾爱带「～」，喜欢打比方",
+    "scenario": "开场场景",
+    "scenarioPlaceholder": "傍晚的咖啡店，窗外下着雨",
+    "createSuccess": "角色建好啦！",
+    "importTitle": "粘贴角色卡 JSON（SillyTavern / Janitor / CAI）",
+    "importSuccess": "导入成功",
+    "emptyTitle": "还没有角色",
+    "emptyDesc": "创建你的第一个 AI 角色，或者从 SillyTavern 导入一个",
+    "version": "v"
+  },
+  "memory": {
+    "title": "记忆",
+    "addLabel": "手动添加记忆",
+    "addPlaceholder": "比如：用户喜欢短回复",
+    "add": "添加",
+    "search": "搜索记忆…",
+    "allTypes": "全部类型",
+    "total": "共",
+    "frozen": "已锁定",
+    "lock": "锁定（防止被遗忘）",
+    "unlock": "解锁",
+    "delete": "删除",
+    "importance": "重要度",
+    "emptyTitle": "还没有记忆",
+    "emptyDesc": "AI 会在聊天中自动提取，你也可以手动添加",
+    "loadMore": "加载更多"
+  },
+  "settings": {
+    "title": "设置",
+    "appearance": "外观",
+    "dark": "深色",
+    "light": "浅色",
+    "motionToggle": "动效与粒子（无障碍）",
+    "account": "账号",
+    "current": "当前登录",
+    "anonymous": "（匿名）",
+    "logout": "退出登录",
+    "notSignedIn": "未登录",
+    "nsfw": "成人内容解锁",
+    "nsfwHint": "需要管理员密钥（部署者设置）。仅限 18 岁以上。",
+    "adminKey": "管理员密钥",
+    "unlock": "解锁",
+    "about": "关于",
+    "versionLine": "Aetherium v0.3 · AGPL v3 · 自带 API",
+    "dataLine": "开源 AI 角色扮演平台 · 数据始终归你"
+  },
+  "memory_kinds": {
+    "person": "人物",
+    "relationship": "关系",
+    "promise": "约定",
+    "item": "物品",
+    "emotion": "情绪",
+    "event": "事件",
+    "preference": "偏好"
+  },
+  "common": {
+    "cancel": "取消",
+    "confirm": "确定",
+    "save": "保存",
+    "delete": "删除",
+    "edit": "编辑",
+    "close": "关闭",
+    "loading": "加载中…",
+    "retry": "重试"
+  }
+}

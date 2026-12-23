@@ -1,0 +1,69 @@
+# Aetherium · Lite 本地配置（自己的电脑）
+platform: lite
+
+database:
+  driver: sqlite
+  path: ./data/app.db
+
+storage:
+  driver: local-fs
+  path: ./uploads
+
+vector:
+  driver: sqlite-vec
+  path: ./data/app.db
+
+queue:
+  driver: inline
+
+cache:
+  driver: memory
+
+server:
+  port: 5173
+
+auth:
+  allow_anonymous: true
+  require_email: false
+  age_verification: true
+
+features:
+  memory_engine: true
+  model_gateway: true
+  character_system: true
+  chat: true
+  story_line: true
+  world_book: true
+  rpg_custom_stats: true
+  rpg_backpack: true
+  rpg_quest: true
+  rpg_dice: true
+  rpg_combat: true
+  dm_mode: true
+  unified_output_panel: true
+  theme_system: true
+  i18n_full: true
+  iphone_pwa: true
+  group_chat: true
+  group_multi_ai: true
+  friend_system: true
+  collab_story: true
+  invite_code: true
+  message_enhanced: true
+  active_messages: true
+  voice_message: true
+  image_generation: true
+  tts: true
+  auto_backup: true
+  login_history: true
+  todo_reminder: true
+  scheduled_message: true
+  character_library: true
+  character_import_export: true
+  character_share: true
+  character_tags: true
+  voice_call: false
+  live2d: false
+  bgm: false
+  voice_clone: false
+  voice_room: false

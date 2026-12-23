@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["@cloudflare/workers-types"],
+    "paths": {
+      "@ai-rp/shared": ["packages/shared/index.ts"],
+      "@ai-rp/core": ["packages/core/index.ts"],
+      "@ai-rp/core/*": ["packages/core/src/*"],
+      "@ai-rp/platform": ["packages/platform/index.ts"],
+      "@ai-rp/platform/*": ["packages/platform/*"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "aetherium",
+  "version": "0.2.0",
+  "private": true,
+  "license": "AGPL-3.0-or-later",
+  "description": "Aetherium — 开源 AI 角色扮演与对话创作平台 · BYO API · 多平台部署 · iPhone PWA 优先",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "turbo": "^2.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^5.1.2"
+  }
+}

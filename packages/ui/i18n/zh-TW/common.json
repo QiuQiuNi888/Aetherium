@@ -1,0 +1,107 @@
+{
+  "app": {
+    "name": "Aetherium",
+    "tagline": "點一下就能玩 · 玩到爽 · 長篇不斷線 · 資料都在你手上",
+    "footer": "© 2026 Aetherium · AGPL v3 · 源碼開源"
+  },
+  "launch": {
+    "startAnonymous": "直接開玩（免註冊）",
+    "hint": "不用註冊 · 接自己的 API · 資料和規則都是你的"
+  },
+  "nav": {
+    "chat": "聊天",
+    "characters": "角色",
+    "memory": "記憶",
+    "settings": "設定",
+    "theme": "主題",
+    "motion": "動態效果"
+  },
+  "chat": {
+    "title": "聊天",
+    "newSession": "新對話",
+    "sessions": "對話紀錄",
+    "inputPlaceholder": "想說點什麼～（按 Enter 送出，Shift+Enter 換行）",
+    "send": "送出",
+    "sending": "…",
+    "stop": "停",
+    "emptyTitle": "來聊聊吧",
+    "emptyDesc": "挑個角色，或者直接開始打字",
+    "error": "好像出了點狀況"
+  },
+  "characters": {
+    "title": "角色",
+    "create": "新增",
+    "import": "匯入",
+    "name": "名字",
+    "namePlaceholder": "例如：星野凜",
+    "tagline": "一句話介紹",
+    "taglinePlaceholder": "溫柔的咖啡店老闆",
+    "personality": "個性",
+    "personalityPlaceholder": "溫柔、細心，偶爾嘴賤…",
+    "speakingStyle": "說話風格",
+    "speakingStylePlaceholder": "句尾喜歡加「～」，很愛打比方",
+    "scenario": "開場場景",
+    "scenarioPlaceholder": "傍晚的咖啡店，窗外下著雨",
+    "createSuccess": "角色建好了！",
+    "importTitle": "貼上角色卡 JSON（SillyTavern / Janitor / CAI）",
+    "importSuccess": "匯入成功",
+    "emptyTitle": "還沒有角色",
+    "emptyDesc": "建立你的第一個 AI 角色，或是從 SillyTavern 匯入一個",
+    "version": "v"
+  },
+  "memory": {
+    "title": "記憶",
+    "addLabel": "手動加一條記憶",
+    "addPlaceholder": "例如：用戶喜歡簡短回覆",
+    "add": "新增",
+    "search": "搜尋記憶…",
+    "allTypes": "全部類型",
+    "total": "共",
+    "frozen": "已鎖定",
+    "lock": "鎖定（防止被遺忘）",
+    "unlock": "解鎖",
+    "delete": "刪除",
+    "importance": "重要度",
+    "emptyTitle": "還沒有記憶",
+    "emptyDesc": "AI 會在聊天中自動抓取，你也可以自己加",
+    "loadMore": "載入更多"
+  },
+  "settings": {
+    "title": "設定",
+    "appearance": "外觀",
+    "dark": "深色",
+    "light": "淺色",
+    "motionToggle": "動態與粒子效果（無障礙）",
+    "account": "帳號",
+    "current": "目前登入",
+    "anonymous": "（匿名）",
+    "logout": "登出",
+    "notSignedIn": "尚未登入",
+    "nsfw": "成人內容解鎖",
+    "nsfwHint": "需要管理員金鑰（由部署者設定）。僅限 18 歲以上。",
+    "adminKey": "管理員金鑰",
+    "unlock": "解鎖",
+    "about": "關於",
+    "versionLine": "Aetherium v0.3 · AGPL v3 · 自帶 API",
+    "dataLine": "開源 AI 角色扮演平台 · 資料永遠是你的"
+  },
+  "memory_kinds": {
+    "person": "人物",
+    "relationship": "關係",
+    "promise": "約定",
+    "item": "物品",
+    "emotion": "情緒",
+    "event": "事件",
+    "preference": "偏好"
+  },
+  "common": {
+    "cancel": "取消",
+    "confirm": "確定",
+    "save": "儲存",
+    "delete": "刪除",
+    "edit": "編輯",
+    "close": "關閉",
+    "loading": "載入中…",
+    "retry": "重試"
+  }
+}

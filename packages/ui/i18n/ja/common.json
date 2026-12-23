@@ -1,0 +1,107 @@
+{
+  "app": {
+    "name": "Aetherium",
+    "tagline": "すぐ遊べる · じっくり遊べる · 長い物語も途切れず · データは自分のもの",
+    "footer": "© 2026 Aetherium · AGPL v3 · オープンソース"
+  },
+  "launch": {
+    "startAnonymous": "いますぐ始める（登録不要）",
+    "hint": "登録不要 · 自分のAPIを持ってくる · データもルールも自分のもの"
+  },
+  "nav": {
+    "chat": "チャット",
+    "characters": "キャラクター",
+    "memory": "メモリー",
+    "settings": "設定",
+    "theme": "テーマ",
+    "motion": "アニメーション"
+  },
+  "chat": {
+    "title": "チャット",
+    "newSession": "新しい会話",
+    "sessions": "会話一覧",
+    "inputPlaceholder": "何か話しかけて…（Enterで送信、Shift+Enterで改行）",
+    "send": "送信",
+    "sending": "…",
+    "stop": "停止",
+    "emptyTitle": "会話を始めましょう",
+    "emptyDesc": "キャラクターを選ぶか、いきなり話しかけてみよう",
+    "error": "エラーが発生しました"
+  },
+  "characters": {
+    "title": "キャラクター",
+    "create": "新規作成",
+    "import": "インポート",
+    "name": "名前",
+    "namePlaceholder": "例：星野凛",
+    "tagline": "ひとこと紹介",
+    "taglinePlaceholder": "優しいカフェの店主",
+    "personality": "性格",
+    "personalityPlaceholder": "優しくて気が利く、たまに辛口…",
+    "speakingStyle": "話し方",
+    "speakingStylePlaceholder": "語尾に「～」をつける、比喩が好き",
+    "scenario": "开场シーン",
+    "scenarioPlaceholder": "夕方のカフェ、窓の外は雨",
+    "createSuccess": "キャラクターを作成しました！",
+    "importTitle": "キャラクターカードのJSONを貼り付け（SillyTavern / Janitor / CAI）",
+    "importSuccess": "インポート完了",
+    "emptyTitle": "まだキャラクターがいません",
+    "emptyDesc": "最初のAIキャラクターを作ろう、またはSillyTavernから読み込もう",
+    "version": "v"
+  },
+  "memory": {
+    "title": "メモリー",
+    "addLabel": "メモリーを手動で追加",
+    "addPlaceholder": "例：ユーザーは短い返信が好き",
+    "add": "追加",
+    "search": "メモリーを検索…",
+    "allTypes": "すべての種類",
+    "total": "合計",
+    "frozen": "固定済み",
+    "lock": "固定する（忘却から守る）",
+    "unlock": "固定解除",
+    "delete": "削除",
+    "importance": "重要度",
+    "emptyTitle": "まだメモリーがありません",
+    "emptyDesc": "AIが会話から自動的に抽出します。手動で追加もできます",
+    "loadMore": "もっと見る"
+  },
+  "settings": {
+    "title": "設定",
+    "appearance": "外観",
+    "dark": "ダーク",
+    "light": "ライト",
+    "motionToggle": "アニメーションとパーティクル（アクセシビリティ）",
+    "account": "アカウント",
+    "current": "ログイン中",
+    "anonymous": "（匿名）",
+    "logout": "ログアウト",
+    "notSignedIn": "未ログイン",
+    "nsfw": "成人向けコンテンツのロック解除",
+    "nsfwHint": "管理者キーが必要です（デプロイ時に設定）。18歳以上限定。",
+    "adminKey": "管理者キー",
+    "unlock": "ロック解除",
+    "about": "このアプリについて",
+    "versionLine": "Aetherium v0.3 · AGPL v3 · BYO API",
+    "dataLine": "オープンソースのAIロールプレイプラットフォーム · データは自分のもの"
+  },
+  "memory_kinds": {
+    "person": "人物",
+    "relationship": "関係",
+    "promise": "約束",
+    "item": "持ち物",
+    "emotion": "感情",
+    "event": "出来事",
+    "preference": "好み"
+  },
+  "common": {
+    "cancel": "キャンセル",
+    "confirm": "OK",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "close": "閉じる",
+    "loading": "読み込み中…",
+    "retry": "再試行"
+  }
+}

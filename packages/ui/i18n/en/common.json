@@ -1,0 +1,107 @@
+{
+  "app": {
+    "name": "Aetherium",
+    "tagline": "Play right away · Play to the fullest · Long stories stay intact · Your data is yours",
+    "footer": "© 2026 Aetherium · AGPL v3 · Source Code"
+  },
+  "launch": {
+    "startAnonymous": "Start now (anonymous)",
+    "hint": "No sign-up · Bring your own API · Your data, your rules"
+  },
+  "nav": {
+    "chat": "Chat",
+    "characters": "Characters",
+    "memory": "Memory",
+    "settings": "Settings",
+    "theme": "Theme",
+    "motion": "Motion"
+  },
+  "chat": {
+    "title": "Chat",
+    "newSession": "New chat",
+    "sessions": "Sessions",
+    "inputPlaceholder": "Say something… (Enter to send, Shift+Enter for a new line)",
+    "send": "Send",
+    "sending": "…",
+    "stop": "Stop",
+    "emptyTitle": "Start a conversation",
+    "emptyDesc": "Pick a character, or just start typing",
+    "error": "Something went wrong"
+  },
+  "characters": {
+    "title": "Characters",
+    "create": "Create",
+    "import": "Import",
+    "name": "Name",
+    "namePlaceholder": "e.g. Rin Hoshino",
+    "tagline": "One-liner",
+    "taglinePlaceholder": "A gentle café owner",
+    "personality": "Personality",
+    "personalityPlaceholder": "Kind, attentive, with a sharp tongue sometimes…",
+    "speakingStyle": "Speaking style",
+    "speakingStylePlaceholder": "Ends sentences with \"~\", loves metaphors",
+    "scenario": "Opening scene",
+    "scenarioPlaceholder": "Evening at the café, rain outside the window",
+    "createSuccess": "Character created!",
+    "importTitle": "Paste a character card JSON (SillyTavern / Janitor / CAI)",
+    "importSuccess": "Imported successfully",
+    "emptyTitle": "No characters yet",
+    "emptyDesc": "Create your first AI character, or import one from SillyTavern",
+    "version": "v"
+  },
+  "memory": {
+    "title": "Memory",
+    "addLabel": "Add a memory manually",
+    "addPlaceholder": "e.g. The user prefers short replies",
+    "add": "Add",
+    "search": "Search memories…",
+    "allTypes": "All types",
+    "total": "total",
+    "frozen": "locked",
+    "lock": "Lock (protect from forgetting)",
+    "unlock": "Unlock",
+    "delete": "Delete",
+    "importance": "Importance",
+    "emptyTitle": "No memories yet",
+    "emptyDesc": "The AI extracts facts as you chat — or add them yourself",
+    "loadMore": "Load more"
+  },
+  "settings": {
+    "title": "Settings",
+    "appearance": "Appearance",
+    "dark": "Dark",
+    "light": "Light",
+    "motionToggle": "Motion & particles (accessibility)",
+    "account": "Account",
+    "current": "Signed in as",
+    "anonymous": "(anonymous)",
+    "logout": "Sign out",
+    "notSignedIn": "Not signed in",
+    "nsfw": "NSFW unlock",
+    "nsfwHint": "Requires an admin key (set by the deployer). 18+ only.",
+    "adminKey": "Admin key",
+    "unlock": "Unlock",
+    "about": "About",
+    "versionLine": "Aetherium v0.3 · AGPL v3 · BYO API",
+    "dataLine": "Open-source AI roleplay platform · Your data stays yours"
+  },
+  "memory_kinds": {
+    "person": "Person",
+    "relationship": "Relationship",
+    "promise": "Promise",
+    "item": "Item",
+    "emotion": "Emotion",
+    "event": "Event",
+    "preference": "Preference"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "loading": "Loading…",
+    "retry": "Retry"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["node"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "declaration": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "rootDir": ".",
+    "paths": {
+      "@ai-rp/shared": ["/workspace/base/packages/shared/index.ts"],
+      "@ai-rp/shared/*": ["/workspace/base/packages/shared/*"],
+      "@ai-rp/core": ["/workspace/base/packages/core/index.ts"],
+      "@ai-rp/core/*": ["/workspace/base/packages/core/*"],
+      "@ai-rp/platform": ["/workspace/base/packages/platform/index.ts"],
+      "@ai-rp/platform/*": ["/workspace/base/packages/platform/*"],
+      "@ai-rp/ui": ["/workspace/base/packages/ui/index.ts"],
+      "@ai-rp/ui/*": ["/workspace/base/packages/ui/*"]
+    }
+  },
+  "exclude": ["node_modules", "dist"]
+}

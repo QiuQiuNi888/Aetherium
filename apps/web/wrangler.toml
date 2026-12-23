@@ -1,0 +1,7 @@
+# Aetherium Cloudflare Pages 配置
+name = "aetherium-web"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-01-01"
+
+# Pages 项目（通过 `wrangler pages deploy dist` 部署）
+# 自定义域名在 Dashboard → Pages → Settings → Domains 中配置

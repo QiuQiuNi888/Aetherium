@@ -1,0 +1,98 @@
+/**
+ * AI Roleplay Platform - 全局样式
+ * Copyright (C) 2026 LobeHub
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ * Source: https://github.com/QiuQiuNi888/Aetherium
+ */
+
+:root {
+  --font-body: "Noto Sans SC", "Source Serif 4", system-ui, sans-serif;
+  --font-title: "Noto Serif SC", "Cormorant Garamond", serif;
+  --radius-card: 20px;
+  --radius-input: 14px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding-top: var(--safe-top);
+  padding-bottom: var(--safe-bottom);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+}
+
+.app-title {
+  font-family: var(--font-title);
+  font-size: 24px;
+  font-weight: 900;
+  letter-spacing: 0.02em;
+}
+
+.theme-toggle {
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.theme-toggle:active { transform: scale(0.9); }
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  text-align: center;
+}
+
+.app-tagline {
+  font-family: var(--font-title);
+  font-size: 18px;
+  opacity: 0.85;
+}
+
+.app-status {
+  font-size: 14px;
+  opacity: 0.6;
+}
+
+.app-footer {
+  padding: 16px;
+  text-align: center;
+  font-size: 12px;
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

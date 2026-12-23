@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "types": ["vite/client"],
+    "paths": {
+      "@ai-rp/ui/tokens": ["packages/ui/tokens/index.ts"],
+      "@ai-rp/ui": ["packages/ui/index.ts"],
+      "@ai-rp/ui/*": ["packages/ui/*/index.ts"],
+      "@ai-rp/shared": ["packages/shared/index.ts"],
+      "@ai-rp/shared/*": ["packages/shared/*"],
+      "@ai-rp/core": ["packages/core/index.ts"],
+      "@ai-rp/core/*": ["packages/core/*"]
+    }
+  },
+  "include": ["src"]
+}

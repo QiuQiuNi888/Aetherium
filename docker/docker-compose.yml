@@ -1,0 +1,36 @@
+# Aetherium 自托管一键部署
+version: '3.8'
+
+services:
+  aetherium:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: aetherium
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - ../data:/app/data
+      - ../uploads:/app/uploads
+      - ../config/selfhosted.config.yaml:/app/config/selfhosted.config.yaml:ro
+    environment:
+      - NODE_ENV=production
+      - CONFIG_PATH=/app/config/selfhosted.config.yaml
+      - NSFW_ADMIN_KEY=${NSFW_ADMIN_KEY:-change-me}
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # 可选：Caddy 反向代理（自动 HTTPS）
+  # caddy:
+  #   image: caddy:2
+  #   ports:
+  #     - "80:80"
+  #     - "443:443"
+  #   volumes:
+  #     - ./Caddyfile:/etc/caddy/Caddyfile
+  #   depends_on:
+  #     - aetherium

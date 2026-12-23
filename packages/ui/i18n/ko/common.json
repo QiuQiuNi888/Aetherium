@@ -1,0 +1,107 @@
+{
+  "app": {
+    "name": "Aetherium",
+    "tagline": "바로 시작해서 · 마음껏 플레이 · 긴 이야기도 안 끊기고 · 데이터는 내 것",
+    "footer": "© 2026 Aetherium · AGPL v3 · 오픈소스"
+  },
+  "launch": {
+    "startAnonymous": "지금 바로 시작 (가입 없이)",
+    "hint": "가입 불필요 · 내 API 연결 · 데이터도 규칙도 내 것"
+  },
+  "nav": {
+    "chat": "채팅",
+    "characters": "캐릭터",
+    "memory": "기억",
+    "settings": "설정",
+    "theme": "테마",
+    "motion": "모션"
+  },
+  "chat": {
+    "title": "채팅",
+    "newSession": "새 대화",
+    "sessions": "대화 목록",
+    "inputPlaceholder": "뭐든 말해봐… (Enter로 전송, Shift+Enter로 줄바꿈)",
+    "send": "전송",
+    "sending": "…",
+    "stop": "정지",
+    "emptyTitle": "대화를 시작해볼까",
+    "emptyDesc": "캐릭터를 고르거나, 그냥 말을 걸어봐",
+    "error": "문제가 발생했어요"
+  },
+  "characters": {
+    "title": "캐릭터",
+    "create": "만들기",
+    "import": "가져오기",
+    "name": "이름",
+    "namePlaceholder": "예: 호시노 린",
+    "tagline": "한 줄 소개",
+    "taglinePlaceholder": "다정한 카페 사장",
+    "personality": "성격",
+    "personalityPlaceholder": "다정하고 세심한데, 가끔 독설도…",
+    "speakingStyle": "말투",
+    "speakingStylePlaceholder": "문장 끝에 '~' 붙이는 거 좋아하고 비유 많이 씀",
+    "scenario": "오프닝 장면",
+    "scenarioPlaceholder": "저녁 카페, 창밖엔 비가 내리는 중",
+    "createSuccess": "캐릭터 만들었어!",
+    "importTitle": "캐릭터 카드 JSON 붙여넣기 (SillyTavern / Janitor / CAI)",
+    "importSuccess": "가져왔어!",
+    "emptyTitle": "아직 캐릭터가 없어",
+    "emptyDesc": "첫 AI 캐릭터를 만들어보거나, SillyTavern에서 가져와",
+    "version": "v"
+  },
+  "memory": {
+    "title": "기억",
+    "addLabel": "기억 직접 추가",
+    "addPlaceholder": "예: 사용자는 짧은 답장을 좋아함",
+    "add": "추가",
+    "search": "기억 검색…",
+    "allTypes": "전체 유형",
+    "total": "총",
+    "frozen": "잠김",
+    "lock": "잠금 (잊지 않도록 보호)",
+    "unlock": "잠금 해제",
+    "delete": "삭제",
+    "importance": "중요도",
+    "emptyTitle": "아직 기억이 없어",
+    "emptyDesc": "대화하다 보면 AI가 자동으로 뽑아줘. 직접 추가할 수도 있어",
+    "loadMore": "더 보기"
+  },
+  "settings": {
+    "title": "설정",
+    "appearance": "화면",
+    "dark": "다크",
+    "light": "라이트",
+    "motionToggle": "모션 & 파티클 (접근성)",
+    "account": "계정",
+    "current": "현재 로그인",
+    "anonymous": "(익명)",
+    "logout": "로그아웃",
+    "notSignedIn": "로그인 안 됨",
+    "nsfw": "성인 콘텐츠 잠금 해제",
+    "nsfwHint": "관리자 키 필요 (배포자가 설정). 18세 이상 전용.",
+    "adminKey": "관리자 키",
+    "unlock": "잠금 해제",
+    "about": "정보",
+    "versionLine": "Aetherium v0.3 · AGPL v3 · BYO API",
+    "dataLine": "오픈소스 AI 롤플레이 플랫폼 · 데이터는 내 것"
+  },
+  "memory_kinds": {
+    "person": "인물",
+    "relationship": "관계",
+    "promise": "약속",
+    "item": "물건",
+    "emotion": "감정",
+    "event": "사건",
+    "preference": "선호"
+  },
+  "common": {
+    "cancel": "취소",
+    "confirm": "확인",
+    "save": "저장",
+    "delete": "삭제",
+    "edit": "편집",
+    "close": "닫기",
+    "loading": "불러오는 중…",
+    "retry": "다시 시도"
+  }
+}
